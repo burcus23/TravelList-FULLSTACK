@@ -1,0 +1,243 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #faf7fb;
+  color: #3b2d44;
+  padding: 0;
+}
+
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #efe4f3;
+  padding: 14px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  box-shadow: 0 2px 10px rgba(124, 77, 138, 0.04);
+  margin-bottom: 28px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.brand-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #9f67b0 0%, #c076a6 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  box-shadow: 0 3px 8px rgba(159, 103, 176, 0.25);
+}
+
+.brand-text h1 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #4a3158;
+  letter-spacing: -0.3px;
+  line-height: 1.1;
+}
+
+.brand-text span {
+  font-size: 12px;
+  color: #937aa1;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px 32px 20px;
+}
+
+.toast {
+  background-color: #f3e8ff;
+  color: #6b21a8;
+  border: 1px solid #d8b4fe;
+  padding: 10px 16px;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 18px;
+  font-weight: 500;
+}
+
+.tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  background-color: #f4edf8;
+  padding: 4px;
+  border-radius: 12px;
+  border: 1px solid #e7d9ef;
+  gap: 4px;
+}
+
+.tab-btn {
+  padding: 8px 15px;
+  border: none;
+  background-color: transparent;
+  color: #6d567a;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13.5px;
+  transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: #4a3158;
+  background-color: rgba(255, 255, 255, 0.55);
+}
+
+.tab-btn.active {
+  background-color: #ffffff;
+  color: #8e549e;
+  box-shadow: 0 2px 6px rgba(142, 84, 158, 0.14);
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 22px 24px;
+  border-radius: 14px;
+  border: 1px solid #efe4f3;
+  box-shadow: 0 4px 16px rgba(124, 77, 138, 0.05);
+  margin-bottom: 22px;
+}
+
+.card h2 {
+  font-size: 17px;
+  margin-bottom: 16px;
+  color: #533763;
+  border-bottom: 1px solid #f3eaf7;
+  padding-bottom: 10px;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+input, select {
+  background-color: #fdfbfd;
+  color: #3b2d44;
+  padding: 9px 13px;
+  border: 1px solid #decce6;
+  border-radius: 8px;
+  font-size: 14px;
+  min-width: 175px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+input::placeholder {
+  color: #a691b0;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #a86db5;
+  box-shadow: 0 0 0 3px rgba(168, 109, 181, 0.15);
+  background-color: #ffffff;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #9f67b0 0%, #b56c9d 100%);
+  color: #ffffff;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.15s, transform 0.1s;
+}
+
+.btn-primary:hover {
+  opacity: 0.92;
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+.btn-danger {
+  background-color: #fce7f3;
+  color: #be185d;
+  border: 1px solid #fbcfe8;
+  padding: 5px 11px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn-danger:hover {
+  background-color: #fbcfe8;
+}
+
+.btn-badge-x {
+  background-color: #d98cb3;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  font-size: 10px;
+  line-height: 16px;
+  text-align: center;
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+.btn-badge-x:hover {
+  background-color: #be185d;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+th, td {
+  border-bottom: 1px solid #f1e6f5;
+  padding: 11px 13px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  background-color: #f9f3fc;
+  font-weight: 600;
+  color: #6d527c;
+  border-top: 1px solid #efe3f4;
+}
+
+tr:hover td {
+  background-color: #fcf9fe;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  background-color: #f4e6fa;
+  color: #7c428f;
+  border: 1px solid #e6cef0;
+  padding: 3px 9px;
+  border-radius: 14px;
+  font-size: 12px;
+  font-weight: 500;
+  margin: 2px;
+}
